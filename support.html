@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Support — TrailerTilt</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" style="text-decoration:none;color:inherit"><span class="wordmark">TRAILER <span class="dot">·</span> <span class="accent">TILT</span></span></a>
+    <nav>
+      <a href="privacy.html">Privacy</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Support</h1>
+    <em class="subtitle">Help, FAQs, and how to report a bug</em>
+
+    <p>Need help with TrailerTilt? Email <a href="mailto:hess.jacobr@gmail.com"><strong>hess.jacobr@gmail.com</strong></a> and include:</p>
+    <ul>
+      <li>iPhone / Apple Watch model and iOS / watchOS version</li>
+      <li>TrailerTilt version (Settings → Data &amp; About → Version + Build)</li>
+      <li>A short description of what you expected vs. what happened</li>
+      <li>A screenshot or screen recording if you have one</li>
+    </ul>
+    <p>I'll respond as quickly as I can. This is a small independent project, so a same-day reply isn't always possible — typical turnaround is 1–3 business days.</p>
+
+    <h2>Common questions</h2>
+
+    <h3>The bubble jumps around even when I'm parked.</h3>
+    <p>The phone needs to be mounted to the rig, not just sitting on the dash. Vibration from idling, wind, or someone walking inside will move the bubble. Try the Smart Re-Zero option in Settings → Leveling, and re-zero on a known-flat surface before relying on it.</p>
+
+    <h3>My watch doesn't show up next to my phone.</h3>
+    <p>The watch needs to be paired to your iPhone in the Watch app, on the same iCloud account, and have the TrailerTilt watch app installed. If you just installed TrailerTilt, give the watch a minute to receive the app — open the Watch app on iPhone to verify it's listed under "Installed on Apple Watch."</p>
+
+    <h3>Leveling never reports "LEVEL."</h3>
+    <p>Check Settings → Leveling → Green Threshold. The default is 1.0°. Absorption fridges want tighter (around 2.0°). If you've increased capacity above what your rig actually has, the app will report level when you aren't — set capacity to match your rig's real tolerance.</p>
+
+    <h3>iCloud says "signed out" but I'm signed in.</h3>
+    <p>Open iOS Settings → [your name] at the top and check iCloud → iCloud Drive is on. If iCloud Drive is off, CloudKit sync (Sites &amp; Rigs across devices) can't run.</p>
+
+    <h3>I lost my sites.</h3>
+    <p>Sites sync via your private iCloud database. If you signed out of iCloud, they remain in the iCloud database — sign back in on a device with TrailerTilt installed and they'll re-appear. If you deleted them in-app, they're gone (no remote backup).</p>
+
+    <h3>How do I export my data?</h3>
+    <p>Settings → Data &amp; About → Export Sites. Produces a JSON file you can save anywhere via the share sheet.</p>
+
+    <h2>Reporting a bug</h2>
+    <p>If something crashed or behaved wrong, the most useful thing you can send is the output of:</p>
+    <p><code>iOS Settings → Privacy &amp; Security → Analytics &amp; Improvements → Analytics Data</code></p>
+    <p>Look for the most recent <code>TrailerTilt-*</code> file and email it as an attachment.</p>
+
+    <h2>Contact</h2>
+    <p><a href="mailto:hess.jacobr@gmail.com"><strong>hess.jacobr@gmail.com</strong></a></p>
+  </main>
+  <footer>© 2026 Jacob Hess</footer>
+</body>
+</html>

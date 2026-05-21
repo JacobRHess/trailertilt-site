@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Privacy — TrailerTilt</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" style="text-decoration:none;color:inherit"><span class="wordmark">TRAILER <span class="dot">·</span> <span class="accent">TILT</span></span></a>
+    <nav>
+      <a href="privacy.html">Privacy</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Privacy Policy</h1>
+    <em class="subtitle">Last updated: May 20, 2026</em>
+
+    <p>TrailerTilt is built by an independent developer. The app is designed to keep your data on your own devices. There is no TrailerTilt server, no analytics platform, and no third-party tracking SDKs.</p>
+
+    <h2>Data we collect</h2>
+    <p><strong>None.</strong> TrailerTilt does not transmit any personal information to a server we operate. We have no account system, no login, and no telemetry pipeline.</p>
+    <p>The app does store information <em>on your device</em> and, if you are signed in to iCloud, in <em>your</em> private iCloud database. That data is only readable by you on devices signed in to your Apple ID.</p>
+
+    <h2>What is stored on your device</h2>
+    <ul>
+      <li><strong>Sites</strong> you save (name, notes, coordinates, photos, visit history)</li>
+      <li><strong>Rigs</strong> you create (name, leveling method, capacity, green threshold)</li>
+      <li><strong>Preferences</strong> (feedback toggles, role, threshold)</li>
+      <li><strong>Cached sensor calibration</strong> (zero offsets, sensor health flags)</li>
+    </ul>
+    <p>If iCloud is signed in on your device, Sites and Rigs sync through <strong>CloudKit private database</strong> under your Apple ID. Apple operates that infrastructure under their own privacy terms; we cannot read it.</p>
+    <p>If iCloud is signed out, the data stays local to that device only.</p>
+
+    <h2>Permissions TrailerTilt requests</h2>
+    <table>
+      <tr><th>Permission</th><th>Why we ask</th></tr>
+      <tr><td>Motion &amp; Fitness</td><td>Read tilt from the device's accelerometer and gyroscope. This is the core leveling feature.</td></tr>
+      <tr><td>Location (When In Use)</td><td>Tag and re-find your saved sites. Coordinates are stored locally and (if signed in) synced via your private iCloud. We do not stream location anywhere else.</td></tr>
+      <tr><td>Local Network</td><td>Discover and pair with a nearby iPad or Mac running TrailerTilt so it can act as a big-screen display. Pairing is per-session and uses Apple Multipeer Connectivity over your local Wi-Fi only.</td></tr>
+      <tr><td>Camera</td><td>Take a photo to attach to a saved site.</td></tr>
+      <tr><td>Photo Library</td><td>Choose an existing photo to attach to a site, or save a site photo back to your library.</td></tr>
+      <tr><td>Notifications</td><td>Optional "settling re-check" reminder fires once after you reach level. You can disable this in Settings.</td></tr>
+    </table>
+    <p>You can revoke any of these at any time in iOS Settings → TrailerTilt.</p>
+
+    <h2>What we do not do</h2>
+    <ul>
+      <li>No analytics SDKs (no Firebase, no Mixpanel, no Sentry-cloud)</li>
+      <li>No advertising identifiers</li>
+      <li>No tracking across apps or websites</li>
+      <li>No selling or sharing of data with third parties</li>
+      <li>No background location, no precise location uploads</li>
+    </ul>
+    <p>Optional crash and performance diagnostics may be collected by Apple via MetricKit and shared with the developer through Apple's standard developer reporting. This data is aggregated and tied to your device/OS only if you have opted in to "Share With App Developers" in iOS Settings → Privacy &amp; Security → Analytics &amp; Improvements.</p>
+
+    <h2>Children's privacy</h2>
+    <p>TrailerTilt is not directed to children under 13 and we do not knowingly collect data from them.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes, the "Last updated" date above changes and the new version replaces this one. Material changes will be called out in the app's release notes.</p>
+
+    <h2>Contact</h2>
+    <p>Questions, concerns, or data requests: <a href="mailto:hess.jacobr@gmail.com">hess.jacobr@gmail.com</a></p>
+  </main>
+  <footer>© 2026 Jacob Hess</footer>
+</body>
+</html>
